@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c4f81780d34693bfc2f761c05a5cb04d",
+    "content-hash": "97d482aa150156ae430009b4775a7594",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -9279,6 +9279,42 @@
             "time": "2026-10-22T09:36:43+00:00"
         },
         {
+            "name": "os2forms/os2forms_metadata",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/OS2Forms/os2forms_metadata.git",
+                "reference": "c79ef49221a168c67bab337a1c7333f8b4ec201f"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/OS2Forms/os2forms_metadata/zipball/c79ef49221a168c67bab337a1c7333f8b4ec201f",
+                "reference": "c79ef49221a168c67bab337a1c7333f8b4ec201f",
+                "shasum": ""
+            },
+            "require": {
+                "os2forms/os2forms": "^6.0"
+            },
+            "default-branch": true,
+            "type": "drupal-module",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "EUPL-1.2"
+            ],
+            "authors": [
+                {
+                    "name": "Stanislav Kutasevits",
+                    "email": "stan@bellcom.dk"
+                }
+            ],
+            "description": "OS2Forms metadata",
+            "support": {
+                "issues": "https://github.com/OS2Forms/os2forms_metadata/issues",
+                "source": "https://github.com/OS2Forms/os2forms_metadata/tree/main"
+            },
+            "time": "2026-12-08T14:11:51+00:00"
+        },
+        {
             "name": "os2forms/os2forms_sync",
             "version": "1.4.0",
             "source": {
@@ -18190,6 +18226,7 @@
         "drupal/webform_analysis": 10,
         "drupal/webform_composite": 5,
         "drupal/webform_views": 15,
+        "os2forms/os2forms_metadata": 20,
         "os2web/os2web_logging": 20
     },
     "prefer-stable": true,

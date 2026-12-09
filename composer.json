@@ -53,6 +53,7 @@
         "mglaman/composer-drupal-lenient": "^1.0",
         "os2forms/os2forms": "^6.0",
         "os2forms/os2forms_forloeb_profile": "^2.0",
+        "os2forms/os2forms_metadata": "dev-main",
         "os2forms/os2forms_sync": "^1.2",
         "os2web/os2web_logging": "dev-master",
         "simplesamlphp/simplesamlphp": "^2.0",
