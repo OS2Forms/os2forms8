@@ -9369,16 +9369,16 @@
         },
         {
             "name": "os2web/os2web_datalookup",
-            "version": "3.6.0",
+            "version": "3.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/OS2web/os2web_datalookup.git",
-                "reference": "ddb5644333cda219742c5f99168feef3a9dfc939"
+                "reference": "58946aa10ce44ea324b642528ee937f27824da47"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/OS2web/os2web_datalookup/zipball/ddb5644333cda219742c5f99168feef3a9dfc939",
-                "reference": "ddb5644333cda219742c5f99168feef3a9dfc939",
+                "url": "https://api.github.com/repos/OS2web/os2web_datalookup/zipball/58946aa10ce44ea324b642528ee937f27824da47",
+                "reference": "58946aa10ce44ea324b642528ee937f27824da47",
                 "shasum": ""
             },
             "require": {
@@ -9400,9 +9400,9 @@
             "description": "Provides integration with Danish data lookup services such as Service platformen or Datafordeler.",
             "support": {
                 "issues": "https://github.com/OS2web/os2web_datalookup/issues",
-                "source": "https://github.com/OS2web/os2web_datalookup/tree/3.6.0"
+                "source": "https://github.com/OS2web/os2web_datalookup/tree/3.7.0"
             },
-            "time": "2026-11-05T14:39:45+00:00"
+            "time": "2026-12-09T09:45:06+00:00"
         },
         {
             "name": "os2web/os2web_key",
