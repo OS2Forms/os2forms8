@@ -2836,17 +2836,17 @@
         },
         {
             "name": "drupal/entity_print",
-            "version": "2.20.0",
+            "version": "2.21.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/entity_print.git",
-                "reference": "8.x-2.20"
+                "reference": "8.x-2.21"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/entity_print-8.x-2.20.zip",
-                "reference": "8.x-2.20",
-                "shasum": "e89ff5234eb1dd4d2f6e500cdf594272c9f216a1"
+                "url": "https://ftp.drupal.org/files/projects/entity_print-8.x-2.21.zip",
+                "reference": "8.x-2.21",
+                "shasum": "d6a3db4717109079bbbea93f53a9b4e77bfdbc13"
             },
             "require": {
                 "dompdf/dompdf": ">=2.0.7",
@@ -2862,8 +2862,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-2.20",
-                    "datestamp": "1794419450",
+                    "version": "8.x-2.21",
+                    "datestamp": "1796835943",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
