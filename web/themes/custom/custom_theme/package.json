@@ -25,7 +25,7 @@
     "gulp-babel": "^7.0.0",
     "gulp-concat": "^2.6.1",
     "gulp-debug": "^3.2.0",
-    "gulp-modernizr": "^2.0.0",
+    "gulp-modernizr": "^5.0.3",
     "gulp-sass": "^5.1.0",
     "gulp-sourcemaps": "^2.6.5",
     "sass": "^1.77.8"
